@@ -10,7 +10,7 @@
       "description": "用一个主色预览、应用、验证并回滚 Windows 主题。 Preview, apply, verify, and roll back coordinated Windows themes.",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/muzijin701/zen-computer-marketplace.git",
+        "url": "https://github.com/muzijin701/zen-one-tone-windows.git",
         "path": "plugin",
         "sha": "00c089738672b725ca4c532cd750837363dc0623"
       }

@@ -6,7 +6,7 @@
 
 | 插件 | 用途 |
 | --- | --- |
-| [zen-one-tone-windows](https://github.com/muzijin701/zen-computer-marketplace) | 从一个主色预览、应用、验证和回滚 Windows 主题。 |
+| [zen-one-tone-windows](https://github.com/muzijin701/zen-one-tone-windows) | 从一个主色预览、应用、验证和回滚 Windows 主题。 |
 | [wx-video-account-notes](https://github.com/muzijin701/wx-video-account-notes) | 将微信视频号分享链接整理成 Markdown 笔记。 |
 
 ## 安装
