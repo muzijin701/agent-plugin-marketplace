@@ -2,7 +2,7 @@
   "name": "agent-plugin-marketplace",
   "description": "面向公众的 Agent 插件市场，欢迎通过 PR 贡献。 Public Agent plugin marketplace open to contributions via pull requests.",
   "owner": {
-    "name": "MuZiJin701"
+    "name": "muzijin701"
   },
   "plugins": [
     {
@@ -10,9 +10,9 @@
       "description": "用一个主色预览、应用、验证并回滚 Windows 主题。 Preview, apply, verify, and roll back coordinated Windows themes.",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/MuZiJin701/zen-computer-marketplace.git",
+        "url": "https://github.com/muzijin701/zen-computer-marketplace.git",
         "path": "plugin",
-        "sha": "9c0ad48af71c31a864c4a79ed3c6f51833c8e9ad"
+        "sha": "00c089738672b725ca4c532cd750837363dc0623"
       }
     },
     {
@@ -20,9 +20,9 @@
       "description": "从微信视频号链接提取笔记材料并整理成 Markdown。 Extract note materials from WeChat Channels links and create Markdown notes.",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/MuZiJin701/wx-video-account-notes.git",
+        "url": "https://github.com/muzijin701/wx-video-account-notes.git",
         "path": "plugin",
-        "sha": "49c736425c26ec452aa3cde2e07f6f1d3bec27cd"
+        "sha": "66278e545c63c897bd2b903b6bfc4a542d0c9060"
       }
     }
   ]
