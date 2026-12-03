@@ -20,14 +20,12 @@ Use the GitHub address below to add the public marketplace. To test a local copy
 | GitHub Copilot CLI | `copilot plugin marketplace add muzijin701/agent-plugin-marketplace` | `copilot plugin install <plugin-name>@agent-plugin-marketplace` |
 | Grok Build | `grok plugin marketplace add muzijin701/agent-plugin-marketplace` | `grok plugin install <plugin-name>` |
 
+Codex desktop can also add this marketplace from the Plugins Directory.
+
 When migrating from a project's original marketplace, install from this marketplace and verify the Skill before disabling the old installation. See the source repositories for standalone Skill installation and direct Antigravity installation.
+
+To update a marketplace install, refresh the marketplace, then update the plugin in the same host and open a new session. For standalone Skill updates, see the source repository.
 
 ## Contribute
 
-Open a pull request to propose a public plugin, update a release, or improve the documentation. For new or updated entries, edit the [marketplace manifest](.claude-plugin/marketplace.json) with the plugin name, public Git URL, package directory, and pinned commit SHA. Describe the change and include the results of a test installation in the pull request. Maintainers review contributions before merging.
-
-Run the catalog check and test-install affected plugins from a local copy of the marketplace.
-
-```sh
-python -m unittest discover -s tests
-```
+Open a PR to propose plugins or improve this catalog. See [Maintenance and verification](docs/maintenance.md) to update a pinned version.

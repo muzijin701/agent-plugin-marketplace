@@ -20,14 +20,12 @@
 | GitHub Copilot CLI | `copilot plugin marketplace add muzijin701/agent-plugin-marketplace` | `copilot plugin install <plugin-name>@agent-plugin-marketplace` |
 | Grok Build | `grok plugin marketplace add muzijin701/agent-plugin-marketplace` | `grok plugin install <plugin-name>` |
 
+Codex 桌面端也可在插件目录中添加该市场。
+
 从项目原有市场迁移时，先安装新市场中的插件并确认 Skill 可用，再停用旧市场中的同名安装。独立 Skill 安装和 Antigravity 直装请参阅各插件仓库。
+
+更新市场版时，先在同一个宿主刷新市场，再用它的插件更新入口，完成后开启新会话。独立 Skill 的更新命令见对应项目。
 
 ## 贡献
 
-欢迎提交 PR 新增公开插件、更新发布版本或改进文档。新增或更新条目时，请修改 [市场清单](.claude-plugin/marketplace.json)，提供插件名称、公开 Git 地址、包目录和固定提交 SHA，并在 PR 描述里写明变更内容和试装结果。维护者审核后合并。
-
-在提交前运行目录检查，并用本地市场试装本次变更的插件。
-
-```sh
-python -m unittest discover -s tests
-```
+欢迎通过 PR 新增公开插件或改进目录。更新插件版本请看[维护与验证](docs/maintenance.md)。
