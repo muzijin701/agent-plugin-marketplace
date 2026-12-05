@@ -6,7 +6,7 @@ A public Agent plugin marketplace maintained by [muzijin701](https://github.com/
 
 | Plugin | Purpose |
 | --- | --- |
-| [zen-one-tone-windows](https://github.com/muzijin701/zen-one-tone-windows) | Preview, apply, verify, and roll back coordinated Windows themes from one seed color. |
+| [zen-one-tone-windows](https://github.com/muzijin701/zen-one-tone-windows) | Preview, apply, verify, and roll back coordinated Windows themes from one seed color (Windows 10/11 only). |
 | [wx-video-account-notes](https://github.com/muzijin701/wx-video-account-notes) | Turn a WeChat Channels share link into Markdown notes. |
 
 ## Install
