@@ -1,5 +1,7 @@
 # Agent 插件市场术语
 
+[English](GLOSSARY.en.md)
+
 **插件包**：由 Agent 宿主安装的交付单元，包含插件清单、Skill 及配套资源。
 
 **独立 Skill 安装**：直接向 Agent 宿主安装 Skill，而不安装其所属的**插件包**。
