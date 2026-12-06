@@ -12,7 +12,7 @@
         "source": "git-subdir",
         "url": "https://github.com/muzijin701/zen-one-tone-windows.git",
         "path": "plugin",
-        "sha": "b50cc8863f5f7aa1dd4f5c7fbc60d99230073397"
+        "sha": "a060fae12c2950e25cea8da4bb9e7aee9d570a6c"
       }
     },
     {
@@ -22,7 +22,7 @@
         "source": "git-subdir",
         "url": "https://github.com/muzijin701/wx-video-account-notes.git",
         "path": "plugin",
-        "sha": "49a6ea83b3f276a0bee918f8a592937276f3ca13"
+        "sha": "03321c5327d5c934528debf960d8e3be8618ad99"
       }
     }
   ]
