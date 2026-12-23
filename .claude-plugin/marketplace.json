@@ -7,12 +7,12 @@
   "plugins": [
     {
       "name": "zen-one-tone-windows",
-      "description": "用一个主色预览、应用、验证并回滚 Windows 主题。 Preview, apply, verify, and roll back coordinated Windows themes.",
+      "description": "预览、应用、验证并回滚统一的 Windows 主题配色、字体字号与免管理员显示缩放。 Preview, apply, verify, and roll back unified Windows themes, typography, and non-admin display scaling.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/muzijin701/zen-one-tone-windows.git",
         "path": "plugin",
-        "sha": "a060fae12c2950e25cea8da4bb9e7aee9d570a6c"
+        "sha": "fce55dcb7e61de0d48b749fd835ba01ba587087c"
       }
     },
     {
