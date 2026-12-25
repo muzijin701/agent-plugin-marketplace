@@ -8,6 +8,7 @@ A public Agent plugin marketplace maintained by [muzijin701](https://github.com/
 | --- | --- |
 | [zen-one-tone-windows](https://github.com/muzijin701/zen-one-tone-windows) | Preview, apply, verify, and roll back unified Windows themes, typography, and non-admin display scaling (Windows 10/11 only). |
 | [wx-video-account-notes](https://github.com/muzijin701/wx-video-account-notes) | Turn a WeChat Channels share link into Markdown notes. |
+| [tingye-reader](https://github.com/shatianrui/tingye-vibe-app) | Tingye Reader: library, read/listen-split progress, notes and reading stats in the tingye-ios warm-paper design system (Mistral Vibe / Agent Plugins 1.0). |
 
 ## Install
 
