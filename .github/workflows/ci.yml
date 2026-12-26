@@ -18,14 +18,21 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
+          fetch-depth: 2
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.11"
       - name: Run offline tests and check bilingual documentation
         run: python -B -m unittest discover -s tests -v
       - name: Verify published plugin releases
-        if: github.event_name == 'workflow_dispatch'
-        run: python -B scripts/check_releases.py
+        if: github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request'
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ] && \
+             [ -z "$(git diff --name-only HEAD^1 HEAD -- .claude-plugin/marketplace.json scripts/check_releases.py)" ]; then
+            echo "Catalog and release checker unchanged; skipping online release verification."
+            exit 0
+          fi
+          python -B scripts/check_releases.py

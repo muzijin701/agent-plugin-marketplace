@@ -29,7 +29,7 @@ To update a marketplace install, refresh the marketplace, then update the plugin
 
 ## Contribute
 
-Open a PR to propose plugins or improve this catalog. See [Maintenance and verification](docs/maintenance.en.md) to update a pinned version.
+Open a PR to propose plugins or improve this catalog. Once a plugin is listed, new stable `vX.Y.Z` tags are verified and synced automatically without a manual PR. See [Maintenance and verification](docs/maintenance.en.md) for details.
 
 ## License
 

@@ -15,8 +15,7 @@ VERSION = r"\d+\.\d+\.\d+(?:-[0-9A-Za-z]+(?:[.-][0-9A-Za-z]+)*)?"
 HTTPS_REPO = r"https://[A-Za-z0-9][A-Za-z0-9.-]*(?::[0-9]+)?(?:/[A-Za-z0-9_-][A-Za-z0-9_.-]*)+\.git"
 
 
-def catalog_entries():
-    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+def validate_catalog(catalog):
     entries = catalog["plugins"]
     if catalog["name"] != "agent-plugin-marketplace" or not entries:
         raise ValueError("unexpected market name or empty catalog")
@@ -33,6 +32,11 @@ def catalog_entries():
         if not re.fullmatch(r"[a-f0-9]{40}", source["sha"]):
             raise ValueError(f"{name}: expected a full commit SHA")
     return entries
+
+
+def catalog_entries(path=None):
+    catalog = json.loads((path or CATALOG).read_text(encoding="utf-8"))
+    return validate_catalog(catalog)
 
 
 def package_version(name, read_file):
@@ -74,19 +78,23 @@ def git(root, *args):
     return result.stdout
 
 
+def read_commit_version(root, name, url, path, sha):
+    git(root, "fetch", "--depth=1", "--no-tags", "--no-recurse-submodules", "--quiet", url, sha)
+    if git(root, "cat-file", "-t", sha).strip() != "commit":
+        raise ValueError("pinned SHA is not a commit")
+
+    def read_file(filename):
+        return git(root, "show", f"{sha}:{path}/{filename}")
+
+    return package_version(name, read_file)
+
+
 def check_release(entry):
     name, source = entry["name"], entry["source"]
     url, path, sha = source["url"], source["path"], source["sha"]
     with TemporaryDirectory(prefix="agent-plugin-check-") as root:
         git(root, "init", "--bare", "--quiet", "--template=")
-        git(root, "fetch", "--depth=1", "--no-tags", "--no-recurse-submodules", "--quiet", url, sha)
-        if git(root, "cat-file", "-t", sha).strip() != "commit":
-            raise ValueError("pinned SHA is not a commit")
-
-        def read_file(filename):
-            return git(root, "show", f"{sha}:{path}/{filename}")
-
-        version = package_version(name, read_file)
+        version = read_commit_version(root, name, url, path, sha)
         tag = f"refs/tags/v{version}"
         verify_tag(git(root, "ls-remote", "--tags", url, tag, f"{tag}^{{}}"), tag, sha)
         return version
