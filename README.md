@@ -8,6 +8,7 @@
 | --- | --- |
 | [zen-one-tone-windows](https://github.com/muzijin701/zen-one-tone-windows) | 预览、应用、验证和回滚统一的 Windows 主题配色、字体字号与免管理员显示缩放（仅支持 Windows 10/11）。 |
 | [wx-video-account-notes](https://github.com/muzijin701/wx-video-account-notes) | 将微信视频号分享链接整理成 Markdown 笔记。 |
+| [tingye-reader](https://github.com/shatianrui/tingye-vibe-app) | 听页·阅读知识库：书库、读听分离进度、摘记与阅读统计，暖纸设计系统（Mistral Vibe / Agent Plugins 1.0）。 |
 
 ## 安装
 

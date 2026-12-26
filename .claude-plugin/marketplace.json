@@ -24,6 +24,16 @@
         "path": "plugin",
         "sha": "03321c5327d5c934528debf960d8e3be8618ad99"
       }
+    },
+    {
+      "name": "tingye-reader",
+      "description": "听页·阅读知识库：书库、阅读进度（读听分离）、摘记与阅读统计，视觉遵循 tingye-ios「暖纸」设计系统。 Tingye Reader: library, reading progress (read/listen split), notes and stats in the tingye-ios warm-paper design language.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shatianrui/tingye-vibe-app.git",
+        "path": "plugin/tingye-reader",
+        "sha": "23fe08d21a3b705282179a01c7834f6233c3858d"
+      }
     }
   ]
 }
